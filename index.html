@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yamileth Cuartas | Estilista Profesional en Bello</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container">
+            <div class="logo">Yamileth <span>Cuartas</span></div>
+            <nav class="navbar">
+                <a href="#inicio">Inicio</a>
+                <a href="#servicios">Servicios</a>
+                <a href="#galeria">Galería</a>
+                <a href="#contacto">Citas</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero" id="inicio">
+        <div class="hero-content" data-aos="zoom-out">
+            <h1>Arte, Estilo y <br>Transformación</h1>
+            <p>Especialista en procesos químicos y estética integral.</p>
+            <a href="https://wa.me/573002981328" class="btn-magic">Reserva tu Transformación</a>
+        </div>
+    </section>
+
+    <section class="services" id="servicios">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">Nuestra Carta de Belleza</h2>
+            <div class="services-grid">
+                <div class="service-card" data-aos="fade-up">
+                    <img src="img/servicio-cabello.jpg" alt="Servicios Capilares" class="card-img">
+                    <h3>Procesos Capilares</h3>
+                    <ul>
+                        <li>Keratina Profesional <span>$180.000</span></li>
+                        <li>Colorimetría / Mechas <span>$180.000</span></li>
+                        <li>Hidratación Profunda <span>$100.000</span></li>
+                        <li>Aminoácidos <span>$90.000</span></li>
+                        <li>Repolarización <span>$80.000</span></li>
+                    </ul>
+                </div>
+                <div class="service-card" data-aos="fade-up" data-aos-delay="100">
+                    <img src="img/servicio-uñas.jpg" alt="Uñas Artísticas" class="card-img">
+                    <h3>Arte en Uñas</h3>
+                    <ul>
+                        <li>Manicure/Pedicure Tradicional <span>$50.000</span></li>
+                        <li>Uñas Artificiales <span>$80.000</span></li>
+                        <li>Técnica Press On <span>$80.000</span></li>
+                        <li>Dipping System <span>$70.000</span></li>
+                    </ul>
+                </div>
+                <div class="service-card" data-aos="fade-up" data-aos-delay="200">
+                    <img src="img/servicio-hidratacion.jpg" alt="Cortes" class="card-img">
+                    <h3>Corte y Peinado</h3>
+                    <ul>
+                        <li>Corte para Dama <span>$18.000</span></li>
+                        <li>Cepillado y Planchado <span>$25.000</span></li>
+                        <li>Peinados Gala <span>Cotizar</span></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="gallery" id="galeria">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">Galería de Resultados</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item" data-aos="zoom-in"><img src="img/trabajo-1.jpg" alt="Resultado"></div>
+                <div class="gallery-item" data-aos="zoom-in"><img src="img/trabajo-2.jpg" alt="Resultado"></div>
+                <div class="gallery-item" data-aos="zoom-in"><img src="img/trabajo-3.jpg" alt="Resultado"></div>
+                <div class="gallery-item" data-aos="zoom-in"><img src="img/trabajo-4.jpg" alt="Resultado"></div>
+                <div class="gallery-item" data-aos="zoom-in"><img src="img/trabajo-5.jpg" alt="Resultado"></div>
+                <div class="gallery-item" data-aos="zoom-in"><img src="img/trabajo-6.jpg" alt="Resultado"></div>
+                <div class="gallery-item" data-aos="zoom-in"><img src="img/trabajo-7.jpg" alt="Resultado"></div>
+                <div class="gallery-item" data-aos="zoom-in"><img src="img/trabajo-8.jpg" alt="Resultado"></div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer" id="contacto">
+        <div class="container">
+            <h2>Agenda tu cita</h2>
+            <p>📍 Av 36C # 45-69 1er piso, Las Vegas - Bello, Antioquia</p>
+            <p>📞 300 2981328</p>
+            <a href="https://wa.me/573002981328" class="btn-magic">Escribir por WhatsApp</a>
+            <div class="copyright">© 2026 Yamileth Cuartas Estilista</div>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/573002981328" class="wa-float" target="_blank">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp">
+    </a>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({ duration: 800, once: true });
+        window.onscroll = function() {
+            if (window.scrollY > 80) document.querySelector('.header').classList.add('scrolled');
+            else document.querySelector('.header').classList.remove('scrolled');
+        };
+    </script>
+</body>
+</html>
